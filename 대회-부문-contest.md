@@ -1,5 +1,7 @@
 # Contest Holding Part
 
+
+
 - ChAOS Sham Programming Contest Division 0 : CSPC Div.0
 
   1. Date and Time
@@ -162,4 +164,18 @@
 
 
 
-# 
+# Contest Participation Part
+
+
+
+- 대회 참가비 지원
+
+  1. Qualification
+
+     ChAOS 회원
+
+  2. Contest
+
+     ICT-K Awards - University Department
+
+  
