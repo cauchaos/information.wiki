@@ -14,21 +14,35 @@
 
 - Composition
 
-  백준 온라인 저지 기반 CSPC Division 0 문제 풀이
+  백준 온라인 저지 기반 CSPC Division 0 문제 풀이 ( 대회 부문 contest 참고 )
 
-  온라인 저지란? https://ko.wikipedia.org/wiki/%EC%98%A8%EB%9D%BC%EC%9D%B8_%EC%A0%80%EC%A7%80
-
-  CSPC란? 
+- Online Judge
+  
+  https://ko.wikipedia.org/wiki/온라인_저지
 
 
 
 # Class No.1
 
-목표 : 자료구조와 알고리즘에 대한 깊은 이해도 향상
-일시 : 매주 목요일 학기 중의 경우 오후 6시, 방학 중의 경우 오후 2시
-장소 : 310관 강의실과 팀플실 or 208관 실습실과 팀플실
-구성 : 학기 중의 경우 이론 1시간 + 문제 풀이 CSPC Division 1 + 해설 1시간
-구성 : 방학 중의 경우 문제 풀이 CSPC Division 1 + 해설 1시간
+- Purpose
+
+  자료구조와 알고리즘에 대한 깊은 이해도 향상
+
+- Date and Time
+
+  학기 : 매주 목요일 오후 6시
+  
+  방학 : 매주 목요일 오후 2시
+
+- Place
+
+  310관 강의실과 팀플실 or 208관 실습실과 팀플실
+
+- Compostion
+
+  학기 : 이론 1시간 + 문제 풀이 CSPC Division 1 + 해설 1시간
+
+  방학 : 문제 풀이 CSPC Division 1 + 해설 1시간
 
 
 
