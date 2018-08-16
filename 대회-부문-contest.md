@@ -102,13 +102,15 @@
 
   C Language 일부 분야 내 출제
 
+  소프트웨어학부 내 학회 연합 시 CodeRace 진행
+
 
 
 # Cosmos Camp
 
 - Definition
 
-  학회명인 ChAOS의 반대 의미에서 유래
+  학회명 ChAOS 반대 의미에서 유래
 
 - Date and Time
 
@@ -132,3 +134,26 @@
 
   정답률 40% 이상 50문제 + 정답률 40% 미만 50문제 = 100문제
 
+
+
+# Chung-ang Programming Contest : CPC
+
+- Definition
+
+  학부생 대상 프로그래밍 경진대회
+
+- Date and Time
+
+  2학기 중 9월
+
+- Qualification
+
+  소프트웨어학부 학부생
+
+- Place
+
+  208관 6층 PC 실습실
+
+- Composition
+
+  숭실대학교 연합 시 Soong-sil Chung-ang Algorithm League : SCAL-MOOKJA 진행
