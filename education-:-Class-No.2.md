@@ -18,8 +18,6 @@
 
 # Composition
 
-- 1학기와 여름방학의 경우 C Language, 2학기와 겨울방학의 경우 C++
-
 - 학기
 
   이론 1시간 + 문제 풀이 CSPC Division 2 + 해설 1시간
