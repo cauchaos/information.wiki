@@ -1,20 +1,24 @@
 # Class No.0
 
-- 목표
+- Purpose
 
   프로그래밍 경진대회 대비 실전 감각 향상
 
-- 일시
+- Date and Time
 
-  학기와 방학 구분 없이 매주 토요일 오후 2시
+  매주 토요일 오후 2시
 
-- 장소
+- Place
 
-  Online
+  온라인
 
-- 구성
+- Composition
 
-  문제 풀이 CSPC Division 0 ( 대회 contest 부문 참고 )
+  백준 온라인 저지 기반 CSPC Division 0 문제 풀이
+
+  온라인 저지란? https://ko.wikipedia.org/wiki/%EC%98%A8%EB%9D%BC%EC%9D%B8_%EC%A0%80%EC%A7%80
+
+  CSPC란? 
 
 
 
