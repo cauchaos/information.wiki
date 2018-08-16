@@ -10,7 +10,7 @@
 
   2. Qualification
 
-     Class No.0 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
+     Class No.0 참가자 ( 필수 ), Member ( 선택 )
 
   3. Composition
 
@@ -30,7 +30,7 @@
 
   2. Qualification
 
-     Class No.1 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
+     Class No.1 참가자 ( 필수 ), Member ( 선택 )
 
   3. Composition
 
@@ -48,7 +48,7 @@
 
   2. Qualification
 
-     Class No.2 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
+     Class No.2 참가자 ( 필수 ), Member ( 선택 )
 
   3. Composition
 
@@ -70,7 +70,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생, ChAOS 회원
+     소프트웨어학부 학부생, Member
 
   4. Place
 
@@ -96,7 +96,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생 중 새내기, ChAOS 회원 중 새내기
+     소프트웨어학부 학부생과 Member 중 새내기
 
   4. Place
 
@@ -122,7 +122,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생, ChAOS 회원
+     소프트웨어학부 학부생, Member
 
   4. Place
 
@@ -168,14 +168,32 @@
 
 
 
-- 대회 참가비 지원
+- Fee Support System
 
-  1. Qualification
+  1. Purpose
 
-     ChAOS 회원
+     프로그래밍 경진대회 참가 장려
 
-  2. Contest
+  2. Qualification
+
+     Member
+
+  3. Contest
 
      ICT-K Awards - University Department
 
   
+
+- Team Matching System
+
+  1. Purpose
+
+     팀 단위 신청 대회에 개인 참가 희망자의 팀 구성
+
+  2. Qualification
+
+     소프트웨어학부 학부생, Member
+
+  3. Contest
+
+     UCPC, ACM-ICPC
