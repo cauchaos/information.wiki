@@ -197,3 +197,19 @@
   3. Contest
 
      UCPC, ACM-ICPC
+
+
+
+- Application Management System
+
+  1. Purpose
+
+     중앙대학교 내 ACM-ICPC 참가 관리
+
+  2. Qualification
+
+     소프트웨어학부 학부생, 학회 회원
+
+  3. Contest
+
+     ACM-ICPC
