@@ -71,3 +71,5 @@
   첫 번째. 참가자를 대상으로 문제 제작 방법 실습
 
   두 번째. 운영진 제작 문제 + 참가자 제작 문제 해결하기
+
+# Newbie Programming Contest : NPC or CodeRace 
