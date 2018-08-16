@@ -1,6 +1,6 @@
 # Contest Holding Part
 
-- ChAOS Sham Programming Contest : CSPC Div.0
+- ChAOS Sham Programming Contest Division 0 : CSPC Div.0
 
   1. Date and Time
   
@@ -8,7 +8,7 @@
 
   2. Qualification
 
-     Class No.0 참가자 ( 필수 ) + ChAOS 회원 ( 선택 )
+     Class No.0 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
 
   3. Composition
 
@@ -18,147 +18,147 @@
 
 
 
-# ChAOS Sham Programming Contest : CSPC Div.1
+- ChAOS Sham Programming Contest Division 1 : CSPC Div.1
 
-- Date and Time
+  1. Date and Time
 
-  학기 : 매주 목요일 오후 7시
+     학기 : 매주 목요일 오후 7시
 
-  방학 : 매주 목요일 오후 2시
+     방학 : 매주 목요일 오후 2시
 
-- Qualification
+  2. Qualification
 
-  Class No.1 참가자 ( 필수 ) + ChAOS 회원 ( 선택 )
+     Class No.1 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
 
-- Composition
+  3. Composition
 
-  자료구조 + 알고리즘 문제 구성
+     자료구조, 알고리즘 문제 구성
 
 
 
-# ChAOS Sham Programming Contest : CSPC Div.2
+- ChAOS Sham Programming Contest Division 2 : CSPC Div.2
 
-- Date and Time
+  1. Date and Time
 
-  학기 : 매주 화요일 오후 7시
+     학기 : 매주 화요일 오후 7시
 
-  방학 : 매주 화요일 오후 2시
+     방학 : 매주 화요일 오후 2시
 
-- Qualification
+  2. Qualification
 
-  Class No.2 참가자 ( 필수 ) + ChAOS 회원 ( 선택 )
+     Class No.2 참가자 ( 필수 ), ChAOS 회원 ( 선택 )
 
-- Composition
+  3. Composition
 
-  C Language + C++ 문제 구성
+     C Language, C++ 문제 구성
 
 
 
-# ?! Camp : U+2048 Camp
+- ?! Camp : U+2048 Camp
 
-- Definition
+  1. Definition
 
-  서로의 문제를 보고 놀란 참가자들의 황당함에서 유래
+     서로의 문제를 보고 놀란 참가자들의 황당함에서 유래
 
-  U+2048 은 유니코드 상으로 ?! 를 의미
+     U+2048 은 유니코드 상으로 ?! 를 의미
 
-- Date and Time
+  2. Date and Time
 
-  겨울방학 중 1월
+     겨울방학 중 1월
 
-- Qualification
+  3. Qualification
 
-  소프트웨어학부 학부생 + ChAOS 회원
+     소프트웨어학부 학부생 + ChAOS 회원
 
-- Place
+  4. Place
 
-  208관 6층 PC 실습실
+     208관 6층 PC 실습실
 
-- Composition
+  5. Composition
 
-  첫 번째. 참가자를 대상으로 문제 제작 방법 실습
+     첫 번째. 참가자를 대상으로 문제 제작 방법 실습
 
-  두 번째. 운영진 제작 문제 + 참가자 제작 문제 해결하기
+     두 번째. 운영진 제작 문제 + 참가자 제작 문제 해결하기
 
 
 
-# Newbie Programming Contest : NPC
+- Newbie Programming Contest : NPC
 
-- Definition
+  1. Definition
 
-  새내기 대상 프로그래밍 경진대회
+     새내기 대상 프로그래밍 경진대회
 
-- Date and Time
+  2. Date and Time
 
-  1학기 중 5월
+     1학기 중 5월
 
-- Qualification
+  3. Qualification
 
-  소프트웨어학부 학부생 중 새내기 + ChAOS 회원 중 새내기
+     소프트웨어학부 학부생 중 새내기 + ChAOS 회원 중 새내기
 
-- Place
+  4. Place
 
-  208관 6층 PC 실습실
+     208관 6층 PC 실습실
 
-- Composition
+  5. Composition
 
-  C Language 일부 분야 내 출제
+     C Language 일부 분야 내 출제
 
-  소프트웨어학부 내 학회 연합 시 CodeRace 진행
+     소프트웨어학부 내 학회 연합 시 CodeRace 진행
 
 
 
-# Cosmos Camp
+- Cosmos Camp
 
-- Definition
+  1. Definition
 
-  학회명 ChAOS 반대 의미에서 유래
+     학회명 ChAOS 반대 의미에서 유래
 
-- Date and Time
+  2. Date and Time
 
-  여름방학 중 7월
+     여름방학 중 7월
 
-- Qualification
+  3. Qualification
 
-  소프트웨어학부 학부생 + ChAOS 회원
+     소프트웨어학부 학부생 + ChAOS 회원
 
-- Place
+  4. Place
 
-  208관 6층 PC 실습실
+     208관 6층 PC 실습실
 
-- Composition
+  5. Composition
 
-  백준 온라인 저지 내 다양한 분야와 난이도 100문제 구성
+     백준 온라인 저지 내 다양한 분야와 난이도 100문제 구성
 
-  알고리즘 분류 중심 66문제 + 대회 출처 중심 34제 = 100문제
+     알고리즘 분류 중심 66문제 + 대회 출처 중심 34제 = 100문제
 
-  참가자 해결 문제 50문제 + 참가자 미해결 문제 50문제 = 100문제
+     참가자 해결 문제 50문제 + 참가자 미해결 문제 50문제 = 100문제
 
-  정답률 40% 이상 50문제 + 정답률 40% 미만 50문제 = 100문제
+     정답률 40% 이상 50문제 + 정답률 40% 미만 50문제 = 100문제
 
 
 
-# Chung-ang Programming Contest : CPC
+- Chung-ang Programming Contest : CPC
 
-- Definition
+  1. Definition
 
-  학부생 대상 프로그래밍 경진대회
+     학부생 대상 프로그래밍 경진대회
 
-- Date and Time
+  2. Date and Time
 
-  2학기 중 9월
+     2학기 중 9월
 
-- Qualification
+  3. Qualification
 
-  소프트웨어학부 학부생
+     소프트웨어학부 학부생
 
-- Place
+  4. Place
 
-  208관 6층 PC 실습실
+     208관 6층 PC 실습실
 
-- Composition
+  5. Composition
 
-  숭실대학교 연합 시 Soong-sil Chung-ang Algorithm League : SCAL-MOOKJA 진행
+     숭실대학교 연합 시 Soong-sil Chung-ang Algorithm League : SCAL-MOOKJA 진행
 
 
 
