@@ -1,18 +1,20 @@
-# ChAOS Sham Programming Contest : CSPC Div.0
+# Contest Holding Part
 
-- Date and Time
+- ChAOS Sham Programming Contest : CSPC Div.0
+
+  1. Date and Time
   
-  매주 토요일 오후 2시
+     매주 토요일 오후 2시
 
-- Qualification
+  2. Qualification
 
-  Class No.0 참가자 ( 필수 ) + ChAOS 회원 ( 선택 )
+     Class No.0 참가자 ( 필수 ) + ChAOS 회원 ( 선택 )
 
-- Composition
+  3. Composition
 
-  백준 온라인 저지 내 다양한 분야와 난이도의 문제 구성
+     백준 온라인 저지 내 다양한 분야와 난이도의 문제 구성
 
-  국내외 프로그래밍 경진대회 형식
+     국내외 프로그래밍 경진대회 형식
 
 
 
@@ -157,3 +159,7 @@
 - Composition
 
   숭실대학교 연합 시 Soong-sil Chung-ang Algorithm League : SCAL-MOOKJA 진행
+
+
+
+# 
