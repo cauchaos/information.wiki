@@ -72,4 +72,4 @@
 
   두 번째. 운영진 제작 문제 + 참가자 제작 문제 해결하기
 
-# Newbie Programming Contest : NPC or CodeRace 
+# Newbie Programming Contest : NPC
