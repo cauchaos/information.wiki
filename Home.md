@@ -24,6 +24,6 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 
   연구 부문은 학회에 소속된 회원들이 다양한 영역에서 직접 기획하고 진행하여 장기적으로 다른 회원들이 사용할 수 있는 실질적인 결과물을 산출합니다.
 
-- 도움 부문 library
+- 지원 부문 library
 
   학회에 소속된 회원들에게 다양한 자료를 제공하여 프로그래밍 능력과 알고리즘 적용 능력 증진을 추구합니다.
