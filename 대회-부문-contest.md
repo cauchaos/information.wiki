@@ -164,7 +164,7 @@
 
 
 
-# Contest Participation Part
+# 참가 부분 Participation Part
 
 
 
