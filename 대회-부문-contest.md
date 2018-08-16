@@ -68,7 +68,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생 + ChAOS 회원
+     소프트웨어학부 학부생, ChAOS 회원
 
   4. Place
 
@@ -94,7 +94,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생 중 새내기 + ChAOS 회원 중 새내기
+     소프트웨어학부 학부생 중 새내기, ChAOS 회원 중 새내기
 
   4. Place
 
@@ -120,7 +120,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생 + ChAOS 회원
+     소프트웨어학부 학부생, ChAOS 회원
 
   4. Place
 
