@@ -1,2 +1,6 @@
-# 대회 개최 ChAOS Sham Programming Contest : CSPC
+# 대회 개최 부분
+
+- ChAOS Sham Programming Contest : CSPC
+
+  
 
