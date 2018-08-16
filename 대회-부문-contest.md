@@ -10,7 +10,7 @@
 
   2. Qualification
 
-     Class No.0 참가자 ( 필수 ), Member ( 선택 )
+     Class No.0 참가자 ( 필수 ), 학회 회원 ( 선택 )
 
   3. Composition
 
@@ -30,7 +30,7 @@
 
   2. Qualification
 
-     Class No.1 참가자 ( 필수 ), Member ( 선택 )
+     Class No.1 참가자 ( 필수 ), 학회 회원 ( 선택 )
 
   3. Composition
 
@@ -48,7 +48,7 @@
 
   2. Qualification
 
-     Class No.2 참가자 ( 필수 ), Member ( 선택 )
+     Class No.2 참가자 ( 필수 ), 학회 회원 ( 선택 )
 
   3. Composition
 
@@ -70,7 +70,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생, Member
+     소프트웨어학부 학부생, 학회 회원
 
   4. Place
 
@@ -96,7 +96,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생과 Member 중 새내기
+     소프트웨어학부 학부생과 학회 회원 중 새내기
 
   4. Place
 
@@ -122,7 +122,7 @@
 
   3. Qualification
 
-     소프트웨어학부 학부생, Member
+     소프트웨어학부 학부생, 학회 회원
 
   4. Place
 
@@ -176,11 +176,11 @@
 
   2. Qualification
 
-     Member
+     학회 회원
 
   3. Contest
 
-     ICT-K Awards - University Department
+     ICT 어워드 코리아 - 대학부 알고리즘 프로그래밍
 
   
 
@@ -192,7 +192,7 @@
 
   2. Qualification
 
-     소프트웨어학부 학부생, Member
+     소프트웨어학부 학부생, 학회 회원
 
   3. Contest
 
