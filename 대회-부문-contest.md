@@ -14,6 +14,8 @@
 
   국내외 프로그래밍 경진대회 형식
 
+
+
 # ChAOS Sham Programming Contest : CSPC Div.1
 
 - Date and Time
@@ -30,6 +32,8 @@
 
   자료구조 + 알고리즘 문제 구성
 
+
+
 # ChAOS Sham Programming Contest : CSPC Div.2
 
 - Date and Time
@@ -45,6 +49,8 @@
 - Composition
 
   C Language + C++ 문제 구성
+
+
 
 # ?! Camp : U+2048 Camp
 
@@ -72,4 +78,50 @@
 
   두 번째. 운영진 제작 문제 + 참가자 제작 문제 해결하기
 
+
+
 # Newbie Programming Contest : NPC
+
+- Definition
+
+  새내기 대상 프로그래밍 경진대회
+
+- Date and Time
+
+  1학기 중 5월
+
+- Qualification
+
+  소프트웨어학부 학부생 중 새내기 + ChAOS 회원 중 새내기
+
+- Place
+
+  208관 6층 PC 실습실
+
+- Composition
+
+  
+
+
+
+# Cosmos Camp
+
+- Definition
+
+  학회명인 ChAOS의 반대 의미에서 유래
+
+- Date and Time
+
+  여름방학 중 7월
+
+- Qualification
+
+  소프트웨어학부 학부생 + ChAOS 회원
+
+- Place
+
+  208관 6층 PC 실습실
+
+- Composition
+
+  
