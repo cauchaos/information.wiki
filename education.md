@@ -1,4 +1,4 @@
-# Class No.0
+# CLASS A
 
 - Purpose
 
@@ -22,7 +22,7 @@
 
 
 
-# Class No.1
+# CLASS B
 
 - Purpose
 
@@ -46,7 +46,7 @@
 
 
 
-# Class No.2
+# CLASS C
 
 - Purpose
 
