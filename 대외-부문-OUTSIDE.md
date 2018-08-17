@@ -4,7 +4,7 @@
 
 
 
-# 지원 : Entry Fee Support System
+# 지원 : Fee Support System
 
 - 목적
 
@@ -14,7 +14,7 @@
 
   본 학회의 회원이라면 누구나 지원을 받을 수 있습니다.
 
-- 구성
+- 방법
 
   지원을 희망하는 인원에 따라 지원 비율이 달라집니다.
 
@@ -28,19 +28,25 @@
 
 - 목적
 
-  팀 단위 대회에 대하여 개인 참가를 희망하는 사람들의 팀 구성을 지원하기 위함입니다.
+  팀 단위 대회에 대하여 개인 참가를 희망하는 인원의 팀 구성을 지원하기 위함입니다.
 
 - 자격
 
-     소프트웨어학부 학부생, 학회 회원
+  소프트웨어학부에 재학하는 학생 또는 본 학회의 회원이라면 누구나 참가할 수 있습니다.
 
-  3. Contest
+- 방법
 
-     UCPC, ACM-ICPC
+  신청 인원 중 학년과 실력을 기준으로 팀을 구성하도록 추천합니다.
+
+- 대회
+
+  전국 대학생 프로그래밍 대회 동아리 연합 - UCPC
+
+  Association for Computing Machinery - ICPC
 
 
 
-- Application Management System
+# 관리 : Entry Management System
 
   1. Purpose
 
