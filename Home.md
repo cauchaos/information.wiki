@@ -1,14 +1,24 @@
-# Definition
+# 정의
 
 ChAOS는 Chung-ang Algorithm Organization and Society의 약자로서 중앙대학교 소프트웨어학부에 소속되어 있는 학회입니다.
 
-# Background
+# 배경
 
 ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming Cup, Kakao Code Festival 등 국내외 다양한 프로그래밍 경진대회에 대한 대비의 필요성에 의하여 2017년 새롭게 설립되었습니다.
 
-# Purpose
+# 목표
 
 본 학회가 생각하는 더 나은 개발자는 다음과 같은 조건을 가집니다. 첫 번째로 언어를 자유자재로 다룰 수 있는 숙련도를 지니고 있어야 합니다. 두 번째로 자료구조와 알고리즘에 대한 깊은 이해도를 지니고 있어야 합니다. 이러한 생각 아래 본 학회는 프로그래밍 언어와 자료구조, 알고리즘에 대한 이해와 적용을 증진시키는데 궁극적인 첫 번째 목표를 가지고 있습니다. 본 학회는 Can not you solve the problem? Solve it! 이라는 슬로건 아래 학부와 학회 내 학우들의 알고리즘에 대한 관심과 흥미를 증진시키는데 궁극적인 두 번째 목표를 가지고 있습니다.
+
+# 후원
+
+- NAVER D2 CAMPUS PARTNER
+
+  다른 학생 개발자에게 개발 지식을 공유할 수 있도록 실력있는 SW 동아리, 소모임, 학회, 세미나, 컨퍼런스를 지원하는 NAVER 의 사업으로서 본 학회는 2018 학년도부터 지원을 받고 있습니다. 지원 받은 행사 관련 결과물은 D2 채널을 통해 공유하고 있습니다.
+
+- STARTLINK BAEKJOON ONLINE JUDGE
+
+  
 
 # 사업
 
