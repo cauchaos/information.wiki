@@ -4,7 +4,7 @@
 
 
 
-# 지원 : Fee Support
+# 지원 : Sponsor
 
 - 목적
 
@@ -24,7 +24,7 @@
 
   
 
-# 지원 : Team Matching
+# 지원 : Matcher
 
 - 목적
 
@@ -46,7 +46,7 @@
 
 
 
-# 지원 : ACM-ICPC Enrollment
+# 지원 : Applicant
 
 - 목적
 
@@ -62,7 +62,7 @@
 
 
 
-# 관리 : Participation Survey
+# 관리 : Investigator
 
 - 목적
 
