@@ -62,7 +62,7 @@
 
 
 
-# 관리 : Investigator
+# 지원 : Investigator
 
 - 목적
 
