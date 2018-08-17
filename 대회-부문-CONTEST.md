@@ -134,4 +134,4 @@
 
 - 구성
 
-  숭실대학교의 컴퓨터학부, 소프트웨어학부와 연합 시 Soong-sil Chung-ang Algorithm League ( SCAL-MOOKJA ) 로 대체합니다.
+  숭실대학교의 컴퓨터학부, 소프트웨어학부와 연합으로 진행할 시 Soong-sil Chung-ang Algorithm League ( SCAL-MOOKJA ) 로 대체합니다.
