@@ -2,7 +2,7 @@
 
 본 학회의 사업 중 세 번째인 대회 부문은 한 달에 한 번씩 개최하는 모의 대회와 학기와 방학으로 구분하여 한 번씩 개최하는 네 가지의 공식 대회를 기획하고 진행합니다.
 
-# 대회 : ChAOS Sham Programming Contest : CSPC
+# 대회 : ChAOS Sham Programming Contest
 
 - 일시
   
@@ -14,7 +14,12 @@
 
 - 구성
 
-  
+  오후 1시부터 오후 3시까지 Division 2 : 난이도 하
+
+  오후 4시부터 오후 6시까지 Division 1 : 난이도 중
+
+  오후 7시부터 오후 9시까지 Division 0 : 난이도 상
+
 
 
 - ?! Camp : U+2048 Camp
