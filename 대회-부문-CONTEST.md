@@ -1,59 +1,20 @@
 # 정의
 
-본 학회의 사업 중 세 번째인 대회 부문은 매월 첫 날에 개최하는 모의 대회와 학기와 방학으로 구분하여 한 번씩 개최하는 네 가지의 공식 대회를 기획하고 진행합니다.
+본 학회의 사업 중 세 번째인 대회 부문은 한 달에 한 번씩 개최하는 모의 대회와 학기와 방학으로 구분하여 한 번씩 개최하는 네 가지의 공식 대회를 기획하고 진행합니다.
 
 # 대회 : ChAOS Sham Programming Contest
 
-  1. Date and Time
+- 일시
   
-     매주 토요일 오후 2시
+  매월 첫 번째 주말 오후 2시에 진행합니다.
 
-  2. Qualification
+- 장소
 
-     Class No.0 참가자 ( 필수 ), 학회 회원 ( 선택 )
+  온라인으로 진행합니다.
 
-  3. Composition
+- 구성
 
-     백준 온라인 저지 내 다양한 분야와 난이도의 문제 구성
-
-     국내외 프로그래밍 경진대회 형식
-
-
-
-- ChAOS Sham Programming Contest Division 1 : CSPC Div.1
-
-  1. Date and Time
-
-     학기 : 매주 목요일 오후 7시
-
-     방학 : 매주 목요일 오후 2시
-
-  2. Qualification
-
-     Class No.1 참가자 ( 필수 ), 학회 회원 ( 선택 )
-
-  3. Composition
-
-     자료구조, 알고리즘 문제 구성
-
-
-
-- ChAOS Sham Programming Contest Division 2 : CSPC Div.2
-
-  1. Date and Time
-
-     학기 : 매주 화요일 오후 7시
-
-     방학 : 매주 화요일 오후 2시
-
-  2. Qualification
-
-     Class No.2 참가자 ( 필수 ), 학회 회원 ( 선택 )
-
-  3. Composition
-
-     C Language, C++ 문제 구성
-
+  
 
 
 - ?! Camp : U+2048 Camp
