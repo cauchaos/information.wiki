@@ -4,7 +4,7 @@
 
 
 
-# 연구 : Translator
+# 연구 : Maker
 
 - 정의
 
@@ -16,7 +16,7 @@
 
 
 
-# 연구 : Producer
+# 연구 : Collector
 
 - 정의
 
@@ -28,7 +28,7 @@
 
 
 
-# 연구 : Solver
+# 연구 : Translator
 
 - 정의
 
@@ -43,5 +43,9 @@
 # 연구 : Linker
 
 - 정의
+
+  Computer Science and Engineering 분야의 유용한 웹사이트들을 모아 정리합니다.
+
+- 분야
 
   
