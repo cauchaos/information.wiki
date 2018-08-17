@@ -4,7 +4,7 @@
 
 
 
-# 지원 : Fee Support System
+# 지원 : Fee Support
 
 - 목적
 
@@ -24,7 +24,7 @@
 
   
 
-# 지원 : Team Matching System
+# 지원 : Team Matching
 
 - 목적
 
@@ -46,7 +46,7 @@
 
 
 
-# 지원 : ACM-ICPC Enrollment System
+# 지원 : ACM-ICPC Enrollment
 
 - 목적
 
@@ -62,7 +62,7 @@
 
 
 
-# 관리 : Participation List System
+# 관리 : Participation Survey
 
 - 목적
 
@@ -76,24 +76,4 @@
 
   프로그래밍 경진대회가 개최될 때마다 조사를 통해 참가한 인원과 참가 여부를 판단합니다.
 
-- 대회
-
-  Google Code Jam
-
-  MIDAS Challenge
-
-  ICT K-Awards
-
-  Samsung Collegiate Programming Cup
-
-  UCPC
-
-  Facebook Hacker Cup
-
-  Kakoa Code Festival
-
-  ACM-ICPC
-
-  TOPCIT
-
-  찾아라 프로그래밍 마에스터
+  미공지 프로그래밍 경진대회 참가 여부를 확인할 수 있는 자료를 전달받아 판단합니다.
