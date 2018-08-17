@@ -6,6 +6,10 @@
 
 # 연구 : Translator
 
+- 정의
+
+  
+
 
 
 # 연구 : Producer
