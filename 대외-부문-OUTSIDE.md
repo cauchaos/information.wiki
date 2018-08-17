@@ -1,6 +1,6 @@
-# 참가 부분 Participation Part
+# 정의
 
-
+본 학회의 사업 중 두 번째인 대외 부문은
 
 - Fee Support System
 
