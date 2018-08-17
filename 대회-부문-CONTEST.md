@@ -4,7 +4,7 @@
 
 
 
-# 대회 : ChAOS Sham Programming Contest
+# 대회 : ChAOS Sham Programming Cup ( CSPC )
 
 - 일시
   
