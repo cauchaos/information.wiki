@@ -1,6 +1,8 @@
+# 정의
+
+본 학회의 사업 중 두 번째 부문인 대회 부문은 회원들을 대상으로 모의 대회와 학부생과 회원들을 대상으로 하는 네 가지의 공식 대회를 기획하고 진행합니다.
+
 # 개최 부분 Holding Part
-
-
 
 - ChAOS Sham Programming Contest Division 0 : CSPC Div.0
 
