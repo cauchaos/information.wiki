@@ -52,7 +52,7 @@
 
 
 
-- Newbie Programming Contest : NPC
+# 대회 : Newbie Programming Contest ( NPC )
 
   1. Definition
 
