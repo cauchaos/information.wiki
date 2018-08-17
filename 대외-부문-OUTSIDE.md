@@ -48,14 +48,14 @@
 
 # 관리 : ACM-ICPC Management System
 
-  1. Purpose
+- 목적
 
-     중앙대학교 내 ACM-ICPC 참가 관리
+  중앙대학교 재학생들의 ACM-ICPC 참가 신청을 관리하기 위함입니다.
 
-  2. Qualification
+- 자격
 
-     소프트웨어학부 학부생, 학회 회원
+  중앙대학교에 재학하는 학생이라면 누구나 참가할 수 있습니다.
 
-  3. Contest
+- 방법
 
-     ACM-ICPC
+  
