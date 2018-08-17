@@ -8,7 +8,7 @@
 
 
 
-# 연구 : Collector
+# 연구 : Producer
 
 
 
