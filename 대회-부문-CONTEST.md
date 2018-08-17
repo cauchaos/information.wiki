@@ -106,7 +106,7 @@
 
   백준 온라인 저지 내 다양한 분야와 난이도의 100문제를 다음과 같은 기준으로 출제합니다.
 
-  1. 알고리즘 분류 중심 66문제 + 대회 출처 중심 34제 = 100문제
+  1. 알고리즘 분류 중심 66문제 + 대회 출처 중심 34문제 = 100문제
 
   2. 참가자 해결 문제 50문제 + 참가자 미해결 문제 50문제 = 100문제
 
@@ -114,24 +114,24 @@
 
 
 
-- Chung-ang Programming Contest : CPC
+# 대회 : Chung-ang Programming Contest ( CPC )
 
-  1. Definition
+- 정의
 
-     학부생 대상 프로그래밍 경진대회
+  중앙대학교 소프트웨어학부 재학생을 대상으로 개최하는 프로그래밍 경진대회입니다.
 
-  2. Date and Time
+- 일시
 
-     2학기 중 9월
+  2학기 중 9월에 진행합니다.
 
-  3. Qualification
+- 자격
 
-     소프트웨어학부 학부생
+  소프트웨어학부에 재학하는 학생이라면 누구나 참가할 수 있습니다.
 
-  4. Place
+- 장소
 
-     208관 6층 PC 실습실
+  오프라인으로 208관 6층 PC 실습실에서 진행합니다.
 
-  5. Composition
+- 구성
 
-     숭실대학교 연합 시 Soong-sil Chung-ang Algorithm League : SCAL-MOOKJA 진행
+  숭실대학교의 컴퓨터학부, 소프트웨어학부와 연합 시 Soong-sil Chung-ang Algorithm League ( SCAL-MOOKJA ) 로 대체합니다.
