@@ -76,15 +76,15 @@
 
   208관 6층 PC 실습실에서 진행합니다.
 
-  5. Composition
+- 구성
 
-     C Language 일부 분야 내 출제
+  1학년 1학기 C Language 범위 내에서 출제합니다.
 
-     소프트웨어학부 내 학회 연합 시 CodeRace 진행
+  학부 내 다른 학회들과 연합으로 진행할 시 CodeRace 로 대체합니다.
 
 
 
-- Cosmos Camp
+# 대회 : Cosmos Camp
 
   1. Definition
 
