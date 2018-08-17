@@ -41,7 +41,3 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 - 자료 부문 library
 
   학회에 소속된 회원들에게 다양한 자료를 제공하여 프로그래밍 능력과 알고리즘 적용 능력 증진을 추구합니다.
-
-- 대외 부문 outside
-
-  대외 부문은 프로그래밍 경진대회에 참여하도록 장려하고, 팀 단위 출전 대회 개인 참가 희망자의 팀 구성과 ACM-ICPC 등의 대회에 대한 참가를 관리합니다.
