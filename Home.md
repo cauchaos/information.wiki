@@ -31,9 +31,3 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 - STARTLINK BAEKJOON ONLINE JUDGE
 
   코딩 교육을 하는 STARTLINK 산하 국내 최대 규모의 온라인 저지입니다. 국내 대부분의 기업과 학회의 프로그래밍 경진대회가 개최되고 있으며, 본 학회가 기획하고 진행하는 대회와 교육 모두 BAEKJOON ONLINE JUDGE 를 기반으로 하고있습니다.
-
-# 사업
-
-- 자료 부문 library
-
-  학회에 소속된 회원들에게 다양한 자료를 제공하여 프로그래밍 능력과 알고리즘 적용 능력 증진을 추구합니다.
