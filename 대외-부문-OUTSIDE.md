@@ -46,7 +46,7 @@
 
 
 
-# 관리 : Entry Management System
+# 관리 : ACM-ICPC Management System
 
   1. Purpose
 
