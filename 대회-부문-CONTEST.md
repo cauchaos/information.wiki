@@ -84,7 +84,7 @@
 
 
 
-# 대회 : Cosmos Camp
+# 대회 : COSMOS CAMP
 
 - 정의
 
