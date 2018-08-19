@@ -40,9 +40,9 @@
 
 - 대회
 
-  전국 대학생 프로그래밍 대회 동아리 연합 - UCPC
+  전국 대학생 프로그래밍 대회 동아리 연합 - 전국 대학생 프로그래밍 대회 ( UCPC )
 
-  Association for Computing Machinery - ICPC
+  Association for Computing Machinery - 국제 대학생 프로그래밍 대회 ( ICPC )
 
 
 
