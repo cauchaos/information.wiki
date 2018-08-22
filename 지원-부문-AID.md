@@ -4,7 +4,7 @@
 
 
 
-# 지원 : Sponsor
+# 지원 : Supporter
 
 - 목적
 
