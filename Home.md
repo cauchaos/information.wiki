@@ -36,6 +36,12 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 
 - 제 1장 총칙
 
-  제 1조 (명칭) 본 학회의 정식 명칭은 'Chung-ang university Algorithm Organization and Society'이며, 이하 'ChAOS'라 한다.
+  제 1조 (명칭) 
+ 
+  1. 본 학회의 한글 명칭은 '중앙대학교 알고리즘 학회'이다.
+
+  2. 본 학회의 영문 명칭은 'Chung-ang university Algorithm Organization and Society'이다.
+
+  3. 본 학회의 정식 명칭은 'ChAOS'이며, 한글의 경우에는 '카오스'라 표기한다.
 
   제 2조 (목적) ChAOS는 중앙대학교 소프트웨어학부에 근거하여 알고리즘과 그와 관련하는 학문을 탐구하는 학회이다.
