@@ -26,11 +26,11 @@ Can not you solve the problem? Solve it!
 
     제 1조 (명칭) 
  
-      1. 본 학회의 한글 명칭은 '중앙대학교 알고리즘 학회'이다.
+      1항. 본 학회의 한글 명칭은 '중앙대학교 알고리즘 학회'이다.
 
-      2. 본 학회의 영문 명칭은 'Chung-ang university Algorithm Organization and Society'이다.
+      2항. 본 학회의 영문 명칭은 'Chung-ang university Algorithm Organization and Society'이다.
 
-      3. 본 학회의 정식 명칭은 'ChAOS'이며, 한글의 경우에는 '카오스'라 표기한다.
+      3항. 본 학회의 정식 명칭은 'ChAOS'이며, 한글의 경우에는 '카오스'라 표기한다.
 
     제 2조 (목표)
 
@@ -89,3 +89,5 @@ Can not you solve the problem? Solve it!
       3. 휴면 중 휴면 기간 또는 사유에 변동이 발생할 경우 변경 사항을 알려야 한다.
 
       4. 휴면 기간 동안 기존 등급이 변동되지 않고 유지된다.
+
+    제 6조 ()
