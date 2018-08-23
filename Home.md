@@ -30,7 +30,7 @@ Can not you solve the problem? Solve it!
 
       2항. 본 학회의 영문 명칭은 'Chung-ang university Algorithm Organization and Society'이다.
 
-      3항. 본 학회의 정식 명칭은 'ChAOS'이며, 한글의 경우에는 '카오스'라 표기한다.
+      3항. 본 학회의 약칭은 'ChAOS'이며, 한글의 경우에는 '카오스'라 표기한다.
 
     제 2조 (목표)
 
@@ -72,7 +72,7 @@ Can not you solve the problem? Solve it!
 
       2항. 준회원
 
-           1호. 본 학회가 실시하는 사업 중 회장이 인정하는 일부 활동에 참여할 수 있는 권리를 지닌다.
+           1호. 본 학회가 실시하는 활동 중 회장이 인정하는 일부 활동에 참여할 수 있는 권리를 지닌다.
 
     제 6조 (의무)
 
@@ -186,3 +186,36 @@ Can not you solve the problem? Solve it!
 
       2항. 개정 당일 개정된 회칙을 모든 정회원에게 공고하고, 7일 동안의 이의 제기 기간 동안 이의 제기가 없을 시 효력이 발생한다.
 
+# 연혁
+
+- 2016
+
+  2016. 00 : ChAOS의 전신 [알고하자] 스터디 시작, 시즌3까지 진행
+
+- 2017
+
+  2017. 01 : ChAOS ( Chung-ang Algorithm Organization and Study ) 정식 창립
+
+  2017. 01 : 1대 회장 15 박인서 취임
+
+  2017. 03 : 1대 부회장 17 오준석 취임
+
+  2017. 05 : ChAOS 홈페이지 개설
+
+  2017. 08 : 1학기 서울어코드 우수동아리 선정 ( 4위 )
+
+  2017. 09 : Chung-ang university Programming Contest ( CPC ) 주최
+
+  2017. 11 : ACM-ICPC 본선 대회 진출 ( NoMonk Team )
+
+  2017. 11 : 창의 ICT 공과대학 전공/MACH 관련 동아리 활동 우수자 선정 ( 장려 )
+
+  2017. 12 : 2학기 서울어코드 우수동아리 선정 ( 3위 )
+
+  2017. 12 : 2대 회장 17 오준석 취임
+
+- 2018
+
+  2018. 01 : Naver D2 CAMPUS PATNER 선정
+
+  2018. 02 : 정식 명칭 영문 개정 'Chung-ang university Algorithm Organization and Society'
