@@ -31,3 +31,11 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 - STARTLINK BAEKJOON ONLINE JUDGE
 
   코딩 교육을 하는 STARTLINK 산하 국내 최대 규모의 온라인 저지입니다. 국내 대부분의 기업과 학회의 프로그래밍 경진대회가 개최되고 있으며, 본 학회가 기획하고 진행하는 대회와 교육 모두 BAEKJOON ONLINE JUDGE 를 기반으로 하고있습니다.
+
+# 회칙
+
+- 제 1장 총칙
+
+  제 1조 (명칭) 본 학회의 정식 명칭은 'Chung-ang university Algorithm Organization and Society'이며, 이하 'ChAOS'라 한다.
+
+  제 2조 (목적) ChAOS는 중앙대학교 소프트웨어학부에 근거하여 알고리즘과 그와 관련하는 학문을 탐구하는 학회이다.
