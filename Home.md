@@ -58,4 +58,4 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 
   2. 두 번째 목표
 
-  본 학회는 'Can not you solve the problem? Solve it!' 이라는 슬로건 아래 학부와 학회 내 학우의 알고리즘에 대한 관심과 흥미를 증진시키는데 두 번째 목표를 가진다.
+     본 학회는 'Can not you solve the problem? Solve it!' 이라는 슬로건 아래 학부와 학회 내 학우의 알고리즘에 대한 관심과 흥미를 증진시키는데 두 번째 목표를 가진다.
