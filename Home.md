@@ -6,6 +6,10 @@ ChAOS는 Chung-ang university Algorithm Organization and Society의 약자로서
 
 ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming Cup, Kakao Code Festival 등 국내외 다양한 프로그래밍 경진대회에 대한 대비의 필요성에 의하여 2017년 새롭게 설립되었습니다.
 
+# 표어
+
+Can not you solve the problem? Solve it!
+
 # 후원
 
 - NAVER D2 CAMPUS PARTNER
@@ -42,7 +46,7 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 
   2. 두 번째 목표
 
-     본 학회는 'Can not you solve the problem? Solve it!' 이라는 슬로건 아래 학부와 학회 내 학우의 알고리즘에 대한 관심과 흥미를 증진시키는데 두 번째 목표를 가진다.
+     본 학회는 학부와 학회 내 학우의 알고리즘에 대한 관심과 흥미를 증진시키는데 두 번째 목표를 가진다.
 
 - 제 2장 회원
 
@@ -62,6 +66,10 @@ ACM-ICPC, Facebook Hacker Cup, Google Code Jam, Samsung Collegiate Programming C
 
   제 2조 (의무)
 
-  1. 회원은 본 학회의 활동에 성실하게 참여해야 한다.
+  1. 본 학회의 회원은 본 학회의 활동에 성실하게 참여할 의무를 가진다.
 
-  2. 
+  2. 본 학회의 정회원은 본 학회의 운영에 필요한 회비를 납부해야 한다.
+
+  제 3조 (휴면)
+
+  1. 
