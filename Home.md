@@ -224,6 +224,6 @@ Can not you solve the problem? Solve it!
 
       2018. 05 : 새내기 대상 프로그래밍 경진대회 CodeRace 공동 주최
 
-      2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
+      2018. 06 : 학회 구조 확립 ( 사업국 · 선전국 · 사무국 )
 
-      2018. 08 : ChAOS 구조 개편 ( 사업국, 선전국, 사무국 )
+      2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
