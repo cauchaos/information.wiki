@@ -1,6 +1,6 @@
 # 정의
 
-ChAOS는 Chung-ang Algorithm Organization and Society의 약자로서 중앙대학교 소프트웨어학부에 소속되어 있는 학회입니다.
+ChAOS는 Chung-ang university Algorithm Organization and Society의 약자로서 중앙대학교 소프트웨어학부에 소속되어 있는 학회입니다.
 
 # 배경
 
