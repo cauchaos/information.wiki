@@ -190,32 +190,40 @@ Can not you solve the problem? Solve it!
 
 - 2016
 
-      2016. 00 : ChAOS의 전신 [알고하자] 스터디 시작, 시즌3까지 진행
+      2016. 00 : ChAOS 전신 '알고하자' 스터디 시작, 시즌 3까지 진행
 
 - 2017
 
-  2017. 01 : ChAOS ( Chung-ang Algorithm Organization and Study ) 정식 창립
+      2017. 01 : ChAOS ( Chung-ang Algorithm Organization and Study ) 정식 창립
 
-  2017. 01 : 1대 회장 15 박인서 취임
+      2017. 01 : 1대 회장 15 박인서 취임
 
-  2017. 03 : 1대 부회장 17 오준석 취임
+      2017. 03 : 1대 부회장 17 오준석 취임
 
-  2017. 05 : ChAOS 홈페이지 개설
+      2017. 05 : ChAOS 홈페이지 개설
 
-  2017. 08 : 1학기 서울어코드 우수동아리 선정 ( 4위 )
+      2017. 08 : 1학기 서울어코드 우수동아리 선정 ( 4위 )
 
-  2017. 09 : Chung-ang university Programming Contest ( CPC ) 주최
+      2017. 09 : Chung-ang university Programming Contest ( CPC ) 주최
 
-  2017. 11 : ACM-ICPC 본선 대회 진출 ( NoMonk Team )
+      2017. 11 : ACM-ICPC 본선 대회 진출 ( NoMonk Team )
 
-  2017. 11 : 창의 ICT 공과대학 전공/MACH 관련 동아리 활동 우수자 선정 ( 장려 )
+      2017. 11 : 창의 ICT 공과대학 전공/MACH 관련 동아리 활동 우수자 선정 ( 장려 )
 
-  2017. 12 : 2학기 서울어코드 우수동아리 선정 ( 3위 )
+      2017. 12 : 2학기 서울어코드 우수동아리 선정 ( 3위 )
 
-  2017. 12 : 2대 회장 17 오준석 취임
+      2017. 12 : 2대 회장 17 오준석 취임
 
 - 2018
 
-  2018. 01 : Naver D2 CAMPUS PATNER 선정
+      2018. 01 : Naver D2 CAMPUS PATNER 선정
 
-  2018. 02 : 정식 명칭 영문 개정 'Chung-ang university Algorithm Organization and Society'
+      2018. 02 : 정식 명칭 영문 개정 'Chung-ang university Algorithm Organization and Society'
+
+      2018. 03 : 2대 부회장 17 송정우 취임
+
+      2018. 05 : 새내기 대상 프로그래밍 경진대회 CodeRace 공동 주최
+
+      2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
+
+      2018. 08 : ChAOS 구조 개편 ( 사업부, 선전부, 사무부 )
