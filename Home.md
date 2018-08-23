@@ -226,4 +226,4 @@ Can not you solve the problem? Solve it!
 
       2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
 
-      2018. 08 : ChAOS 구조 개편 ( 사업부, 선전부, 사무부 )
+      2018. 08 : ChAOS 구조 개편 ( 사업국, 선전국, 사무국 )
