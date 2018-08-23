@@ -190,7 +190,7 @@ Can not you solve the problem? Solve it!
 
 - 2016
 
-  2016. 00 : ChAOS의 전신 [알고하자] 스터디 시작, 시즌3까지 진행
+      2016. 00 : ChAOS의 전신 [알고하자] 스터디 시작, 시즌3까지 진행
 
 - 2017
 
