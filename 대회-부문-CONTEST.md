@@ -10,10 +10,23 @@ https://github.com/cauchaos/contest
 
 
 
-# 신청 : SCAL-MOOKJA
+# 신청
 
-모집 신청 기간이 아닙니다.
+- ?! Camp ( U+2048 Camp )
 
+      We are in the middle of preparation.
+
+- Newbie Programming Contest ( NPC )
+
+      https://docs.google.com/forms/d/1k9oQvncrpMA14aiEBg2QWRm6yuTHPo7F5AjFMJmuYlg/viewform
+
+- COSMOS CAMP
+
+      https://docs.google.com/forms/d/1-a7mbpxHHcEhYBot2w5XQtw6GxvNfBUU3SHh62ruF-s/viewform
+
+- Chung-ang university Programming Contest ( CPC )
+
+      We are in the middle of preparation
 
 
 # 대회 : ChAOS Sham Programming Cup ( CSPC )
@@ -128,7 +141,7 @@ https://github.com/cauchaos/contest
 
 
 
-# 대회 : Chung-ang Programming Contest ( CPC )
+# 대회 : Chung-ang university Programming Contest ( CPC )
 
 - 정의
 
