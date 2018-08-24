@@ -218,7 +218,7 @@ Can not you solve the problem? Solve it!
 
       2018. 01 : Naver D2 CAMPUS PATNER 선정
 
-      2018. 02 : 정식 영문 명칭 개정 'Chung-ang university Algorithm Organization and Society'
+      2018. 02 : 영문 명칭 개정 'Chung-ang university Algorithm Organization and Society'
 
       2018. 03 : 2대 부회장 17 송정우 취임
 
