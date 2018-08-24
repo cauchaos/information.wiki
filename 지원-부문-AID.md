@@ -86,7 +86,13 @@
 
 - 목적
 
-      본 학회의 일정과 국내외 프로그래밍 경진대회, 온라인 저지의 일정을 정리합니다.
+      본 학회의 일정과 국내외 온라인 저지, 프로그래밍 경진대회의 일정을 정리합니다.
+
+- 온라인 저지
+
+      Baekjoon Online Judge
+
+      Codeforces
 
 - 프로그래밍 경진대회
 
@@ -109,9 +115,3 @@
       MIDAS Challenge
 
       전국 대학생 프로그래밍 대회 동아리 연합 : UCPC
-
-- 온라인 저지
-
-      Baekjoon Online Judge
-
-      Codeforces
