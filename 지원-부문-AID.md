@@ -79,3 +79,41 @@
 - 방법
 
       예선 신청 등록 시작일부터 등록 마감일 이틀 전까지 신청을 받아 일괄적으로 등록을 처리합니다.
+
+
+
+# 지원 : Calendar
+
+- 목적
+
+      본 학회의 일정과 국내외 프로그래밍 경진대회를 비롯한 국내외 행사 일정을 정리합니다.
+
+- 분류
+
+  프로그래밍 경진대회
+
+      Google Code Jam
+
+      Facebook Hacker Cup
+
+      ACM-ICPC Seoul Regional
+
+      ICT K-Awards
+
+      삼성 대학생 프로그래밍 경진대회 : SCPC
+
+      Kakao Code Festival
+
+      찾아라 프로그래밍 마에스터
+
+      TOPCIT
+
+      MIDAS Challenge
+
+      전국 대학생 프로그래밍 대회 동아리 연합 : UCPC
+
+  온라인 저지
+
+      Baekjoon Online Judge
+
+      Codeforces
