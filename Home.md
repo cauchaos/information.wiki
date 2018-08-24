@@ -190,7 +190,7 @@ Can not you solve the problem? Solve it!
 
 - 2016
 
-      2016. 00 : ChAOS 전신 '알고하자' 스터디 시작, 시즌 3까지 진행
+      2016. 00 : ChAOS 전신 '알고하자' 스터디 시작, SEASON 1 ~ 3 진행
 
 - 2017
 
@@ -200,7 +200,7 @@ Can not you solve the problem? Solve it!
 
       2017. 03 : 1대 부회장 17 오준석 취임
 
-      2017. 05 : ChAOS 홈페이지 개설
+      2017. 05 : ChAOS Homapage 개설
 
       2017. 08 : 1학기 서울어코드 우수동아리 선정 ( 4위 )
 
@@ -218,12 +218,12 @@ Can not you solve the problem? Solve it!
 
       2018. 01 : Naver D2 CAMPUS PATNER 선정
 
-      2018. 02 : 정식 명칭 영문 개정 'Chung-ang university Algorithm Organization and Society'
+      2018. 02 : 정식 영문 명칭 개정 'Chung-ang university Algorithm Organization and Society'
 
       2018. 03 : 2대 부회장 17 송정우 취임
 
       2018. 05 : 새내기 대상 프로그래밍 경진대회 CodeRace 공동 주최
 
-      2018. 06 : 학회 구조 확립 ( 사업국 · 선전국 · 사무국 )
+      2018. 06 : 학회 구조 확립 ( service · notice · office )
 
       2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
