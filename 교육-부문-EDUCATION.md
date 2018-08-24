@@ -10,7 +10,7 @@ https://github.com/cauchaos/education
 
 
 
-# 신청
+# 신청 : 2학기
 
 https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform
 
