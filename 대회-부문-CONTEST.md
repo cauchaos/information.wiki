@@ -4,6 +4,18 @@
 
 
 
+# 주소
+
+https://github.com/cauchaos/contest
+
+
+
+# 신청 : SCAL-MOOKJA
+
+모집 신청 기간이 아닙니다.
+
+
+
 # 대회 : ChAOS Sham Programming Cup ( CSPC )
 
 - 정의
