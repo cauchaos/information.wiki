@@ -2,6 +2,20 @@
 
 본 학회의 사업 중 첫 번째인 교육 부문은 프로그래밍 언어와 자료구조, 알고리즘에 대한 이론을 가르치고 이를 적용할 수 있도록 학기와 방학으로 구분하여 세 가지의 교실을 기획하고 진행합니다.
 
+
+
+# 주소
+
+https://github.com/cauchaos/education
+
+
+
+# 신청
+
+https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform
+
+
+
 # 교실 : CLASS 0
 
 - 목표
