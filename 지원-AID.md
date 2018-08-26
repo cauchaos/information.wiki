@@ -8,19 +8,19 @@
 
 - Support
 
-      We are in the middle of preparation.
+  신청하기
 
 - Match
 
-      https://docs.google.com/forms/d/1qRhKPDRcbJ76xgU2YQ2XGHQJI3IHxbKNHbv-A2xlOHs/viewform
+  [신청하기](https://docs.google.com/forms/d/1qRhKPDRcbJ76xgU2YQ2XGHQJI3IHxbKNHbv-A2xlOHs/viewform)
 
 - Regist
 
-      https://docs.google.com/forms/d/1Qb-uf2IWr2getZrVX8bfFDJ5G9cf4sMUDmgTo9xravI/viewform
+  [신청하기](https://docs.google.com/forms/d/1Qb-uf2IWr2getZrVX8bfFDJ5G9cf4sMUDmgTo9xravI/viewform)
 
 - Calendar
 
-      https://calendar.google.com/calendar/embed?src=cauchaos17%40gmail.com&ctz=Asia%2FSeoul
+  [보러가기](https://calendar.google.com/calendar/embed?src=cauchaos17%40gmail.com&ctz=Asia%2FSeoul)
 
 
 
