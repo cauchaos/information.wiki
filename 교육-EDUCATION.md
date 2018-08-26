@@ -18,15 +18,15 @@ https://github.com/cauchaos/education
 
 - 2분기 : 1학기
 
-      No application via Google Form.
+    No application via Google Form.
 
 - 3분기 : 여름방학
 
-      https://docs.google.com/forms/d/1e9zZOnUMifiFMRHDiSeqIeuyCjq-5vkWnPKmiM97ZIQ/viewform
+    https://docs.google.com/forms/d/1e9zZOnUMifiFMRHDiSeqIeuyCjq-5vkWnPKmiM97ZIQ/viewform
 
 - 4분기 : 2학기
 
-      https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform
+    https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform
 
 
 
