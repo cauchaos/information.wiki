@@ -14,7 +14,7 @@ https://github.com/cauchaos/education
 
 - 1분기 : 겨울방학
 
-     https://docs.google.com/forms/d/1Vc5nXB0SxFp3hVjU296jHHIRyT9sd9-id0k1cdzR1zs/viewform
+    https://docs.google.com/forms/d/1Vc5nXB0SxFp3hVjU296jHHIRyT9sd9-id0k1cdzR1zs/viewform
 
 - 2분기 : 1학기
 
