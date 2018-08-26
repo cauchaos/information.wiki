@@ -18,7 +18,7 @@ https://github.com/cauchaos/education
 
 - 2분기 : 1학기
 
-  No application via Google Form.
+  신청하기
 
 - 3분기 : 여름방학
 
