@@ -14,7 +14,7 @@ https://github.com/cauchaos/education
 
 - 1분기 : 겨울방학
 
-  [Go to apply.](https://docs.google.com/forms/d/1Vc5nXB0SxFp3hVjU296jHHIRyT9sd9-id0k1cdzR1zs/viewform)
+  [신청하기](https://docs.google.com/forms/d/1Vc5nXB0SxFp3hVjU296jHHIRyT9sd9-id0k1cdzR1zs/viewform)
 
 - 2분기 : 1학기
 
@@ -22,11 +22,11 @@ https://github.com/cauchaos/education
 
 - 3분기 : 여름방학
 
-  [Go to apply.](https://docs.google.com/forms/d/1e9zZOnUMifiFMRHDiSeqIeuyCjq-5vkWnPKmiM97ZIQ/viewform)
+  [신청하기](https://docs.google.com/forms/d/1e9zZOnUMifiFMRHDiSeqIeuyCjq-5vkWnPKmiM97ZIQ/viewform)
 
 - 4분기 : 2학기
 
-  [Go to apply.](https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform)
+  [신청하기](https://docs.google.com/forms/d/1Y2Jq9G67JsGvQFEQdGXl70LovW2sxPUnIAp9Nbb5nHY/viewform)
 
 
 
