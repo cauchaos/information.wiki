@@ -14,19 +14,19 @@ https://github.com/cauchaos/contest
 
 - ?! Camp ( U+2048 Camp )
 
-      신청하기
+  신청하기
 
 - Newbie Programming Contest ( NPC )
 
-      [신청하기](https://docs.google.com/forms/d/1k9oQvncrpMA14aiEBg2QWRm6yuTHPo7F5AjFMJmuYlg/viewform)
+  [신청하기](https://docs.google.com/forms/d/1k9oQvncrpMA14aiEBg2QWRm6yuTHPo7F5AjFMJmuYlg/viewform)
 
 - COSMOS CAMP
 
-      [신청하기](https://docs.google.com/forms/d/1-a7mbpxHHcEhYBot2w5XQtw6GxvNfBUU3SHh62ruF-s/viewform)
+  [신청하기](https://docs.google.com/forms/d/1-a7mbpxHHcEhYBot2w5XQtw6GxvNfBUU3SHh62ruF-s/viewform)
 
 - Chung-ang university Programming Contest ( CPC )
 
-      신청하기
+  신청하기
 
 
 # 대회 : ChAOS Sham Programming Cup ( CSPC )
