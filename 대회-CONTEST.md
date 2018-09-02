@@ -26,7 +26,7 @@ https://github.com/cauchaos/contest
 
 - Chung-ang university Programming Contest ( CPC )
 
-  신청하기
+  [신청하기](https://docs.google.com/forms/d/1ykOfvPpaA7w42DlI0H04UxJEr6QZ9J-sJesrzy9714M/viewform)
 
 
 # 대회 : ChAOS Sham Programming Cup ( CSPC )
