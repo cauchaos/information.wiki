@@ -6,4 +6,4 @@
 
 # 주소
 
-https://github.com/cauchaos/laboratory
+https://github.com/cauchaos/research
