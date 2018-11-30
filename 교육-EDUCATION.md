@@ -4,9 +4,25 @@
 
 
 
-# 주소
+# 자료
 
-https://github.com/cauchaos/education
+- CLASS 0
+
+  [TEXTBOOK](https://drive.google.com/open?id=1in2WdDE49aeM7yTkGSA-ZyxjHkkYBQoM)
+
+  [SOLUTION](https://github.com/cauchaos/education/tree/CLASS-0)
+
+- CLASS 1
+
+  [TEXTBOOK](https://drive.google.com/open?id=1XJOhMxZfUm6cQKU271XAIUaiRG7qd1AT)
+
+  [SOLUTION](https://github.com/cauchaos/education/tree/CLASS-1)
+
+- CLASS 2
+
+  [TEXTBOOK](https://drive.google.com/open?id=1m-iFUFG5i-d_jrYZQbNigkyTWUYxSqCS)
+
+  [SOLUTION](https://github.com/cauchaos/education/tree/CLASS-2)
 
 
 
