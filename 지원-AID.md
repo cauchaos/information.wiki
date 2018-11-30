@@ -4,27 +4,19 @@
 
 
 
-# 신청
+# 주소
 
-- Support
+  Supporter
 
-  신청하기
+  [Matcher](https://docs.google.com/forms/d/1qRhKPDRcbJ76xgU2YQ2XGHQJI3IHxbKNHbv-A2xlOHs/viewform)
 
-- Match
+  [Register](https://docs.google.com/forms/d/1Qb-uf2IWr2getZrVX8bfFDJ5G9cf4sMUDmgTo9xravI/viewform)
 
-  [신청하기](https://docs.google.com/forms/d/1qRhKPDRcbJ76xgU2YQ2XGHQJI3IHxbKNHbv-A2xlOHs/viewform)
-
-- Regist
-
-  [신청하기](https://docs.google.com/forms/d/1Qb-uf2IWr2getZrVX8bfFDJ5G9cf4sMUDmgTo9xravI/viewform)
-
-- Calendar
-
-  [보러가기](https://calendar.google.com/calendar/embed?src=cauchaos17%40gmail.com&ctz=Asia%2FSeoul)
+  [Calendar](https://calendar.google.com/calendar/embed?src=cauchaos17%40gmail.com&ctz=Asia%2FSeoul)
 
 
 
-# 지원 : Support
+# 지원 : Supporter
 
 - 목적
 
@@ -44,7 +36,7 @@
 
   
 
-# 지원 : Match
+# 지원 : Matcher
 
 - 목적
 
@@ -66,7 +58,7 @@
 
 
 
-# 지원 : Regist
+# 지원 : Register
 
 - 목적
 
