@@ -8,23 +8,32 @@
 
 - ChAOS Sham Programming Cup ( CSPC )
 
-  [SOLUTION](https://github.com/cauchaos/contest/tree/sham)
+  [정답모음](https://github.com/cauchaos/contest/tree/sham)
 
 - ?! Camp ( U+2048 Camp )
 
-  SOLUTION   신청하기
+  신청하기
+
+  정답모음
 
 - Newbie Programming Contest ( NPC )
 
-  SOLUTION   [신청하기](https://docs.google.com/forms/d/1k9oQvncrpMA14aiEBg2QWRm6yuTHPo7F5AjFMJmuYlg/viewform)
-   
+  [신청하기](https://docs.google.com/forms/d/1k9oQvncrpMA14aiEBg2QWRm6yuTHPo7F5AjFMJmuYlg/viewform)
+ 
+  정답모음
+  
 - COSMOS CAMP
 
-  [SOLUTION](https://github.com/cauchaos/contest/tree/real)   [신청하기](https://docs.google.com/forms/d/1-a7mbpxHHcEhYBot2w5XQtw6GxvNfBUU3SHh62ruF-s/viewform)
+  [신청하기](https://docs.google.com/forms/d/1-a7mbpxHHcEhYBot2w5XQtw6GxvNfBUU3SHh62ruF-s/viewform)
+
+  [정답모음](https://github.com/cauchaos/contest/tree/real)   
 
 - Chung-ang university Programming Contest ( CPC )
 
   [신청하기](https://docs.google.com/forms/d/1ykOfvPpaA7w42DlI0H04UxJEr6QZ9J-sJesrzy9714M/viewform)
+
+  정답모음
+
 
 
 # 대회 : ChAOS Sham Programming Cup ( CSPC )
