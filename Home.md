@@ -198,9 +198,9 @@ Can not you solve the problem? Solve it!
 
       2017. 01 : ChAOS ( Chung-ang Algorithm Organization and Study ) 정식 창립
 
-      2017. 01 : 1대 회장 15 박인서 취임
+      2017. 01 : 1대 정 회장 15 박인서 취임
 
-      2017. 03 : 1대 부회장 17 오준석 취임
+      2017. 03 : 1대 부 회장 17 오준석 취임
 
       2017. 05 : ChAOS Homapage 개설
 
@@ -210,11 +210,11 @@ Can not you solve the problem? Solve it!
 
       2017. 11 : ACM-ICPC 본선 대회 진출 ( NoMonk Team )
 
-      2017. 11 : 창의 ICT 공과대학 전공/MACH 관련 동아리 활동 우수자 선정 ( 장려 )
+      2017. 11 : 창의 ICT 공과대학 학술제 전공/MACH 관련 동아리 활동 우수자 선정 ( 장려 )
 
       2017. 12 : 2학기 서울어코드 우수동아리 선정 ( 3위 )
 
-      2017. 12 : 2대 회장 17 오준석 취임
+      2017. 12 : 2대 정 회장 17 오준석 취임
 
 - 2018
 
@@ -222,10 +222,18 @@ Can not you solve the problem? Solve it!
 
       2018. 02 : 영문 명칭 개정 'Chung-ang university Algorithm Organization and Society'
 
-      2018. 03 : 2대 부회장 17 송정우 취임
+      2018. 03 : 2대 부 회장 17 송정우 취임
 
-      2018. 05 : 새내기 대상 프로그래밍 경진대회 CodeRace 공동 주최
+      2018. 05 : 새내기 대상 프로그래밍 경진대회 CodeRace 공동 주관
 
       2018. 06 : 학회 구조 확립 ( service · notice · office )
 
-      2018. 07 : 밤샘 코딩 갬프 COSMOS CAMP 주최
+      2018. 07 : 밤샘 코딩 캠프 COSMOS CAMP 주최
+
+      2018. 09 : 2대 부 회장 18 정진우 취임
+
+      2018. 09 : Soong-sil Chung-ang Algorithm League ( SCAL-MOOKJA ) 주최
+
+      2018. 11 : ACM-ICPC 본선 대회 진출 ( ZzikMukMan Team )
+
+      2018. 11 : 창의 ICT 공과대학 학술제 전공/MACH 관련 동아리 활동 우수자 선정 ( 우수 )
