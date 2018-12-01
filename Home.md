@@ -236,4 +236,8 @@ Can not you solve the problem? Solve it!
 
       2018. 11 : ACM-ICPC 본선 대회 진출 ( ZzikMukMan Team )
 
+      2018. 11 : ChAOS 첫 번째 정기 모임 개최 ( 회칙 제정 · 3대 회장 선거 )
+
       2018. 11 : 창의 ICT 공과대학 학술제 전공/MACH 관련 동아리 활동 우수자 선정 ( 우수 )
+
+      2018. 12 : 3대 정 회장 18 정진우 취임
