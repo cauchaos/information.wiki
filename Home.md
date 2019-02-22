@@ -192,7 +192,7 @@ Can not you solve the problem? Solve it!
 
 - 2016
 
-      2016. 00 : ChAOS 전신 '알고하자' 스터디 시작, SEASON 1 ~ 3 진행
+      2016. 03 : ChAOS 전신 '알고하자' 스터디 시작, SEASON 1 ~ 3 진행
 
 - 2017
 
@@ -229,6 +229,8 @@ Can not you solve the problem? Solve it!
       2018. 06 : 학회 구조 확립 ( service · notice · office )
 
       2018. 07 : 밤샘 코딩 캠프 COSMOS CAMP 주최
+
+      2018. 07 : ICT K-Awards 대회 수상 ( 동상 : 박인서, 나종우 )
 
       2018. 09 : 2대 부 회장 18 정진우 취임
 
