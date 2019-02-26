@@ -236,7 +236,7 @@ Can not you solve the problem? Solve it!
 
       2018. 09 : Soong-sil Chung-ang Algorithm League ( SCAL-MOOKJA ) 주최
 
-      2018. 11 : ACM-ICPC 본선 대회 진출 ( ZzikMukMan Team )
+      2018. 11 : ACM-ICPC 본선 대회 진출 ( 50등 : ZzikMukMan Team )
 
       2018. 11 : ChAOS 첫 번째 정기 모임 개최 ( 회칙 제정 · 3대 회장 선거 )
 
