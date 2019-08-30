@@ -243,3 +243,11 @@ Can not you solve the problem? Solve it!
       2018. 11 : 창의 ICT 공과대학 학술제 전공/MACH 관련 동아리 활동 우수자 선정 ( 우수 )
 
       2018. 12 : 3대 정 회장 18 정진우 취임
+
+      2019. 03 : 3대 부 회장 17 김영기 취임
+
+      2019. 05 : 새내기 대상 프로그래밍 경진대회 NPC(Newbie Programming Contest) 주관
+
+      2019. 07 : 실력 점검 코딩 캠프 COSMOS CAMP 주최
+
+      2019. 07 : ICT K-Awards 대회 수상 ( 금상 : 나종우, 동상 : 박인서, 김성민)
