@@ -244,7 +244,11 @@ Can not you solve the problem? Solve it!
 
       2018. 12 : 3대 정 회장 18 정진우 취임
 
+- 2019
+
       2019. 03 : 3대 부 회장 17 김영기 취임
+
+      2019. 03 ~ 07 : 연습형 온라인 프로그래밍 대회 2019 1학기 CSPC 주관
 
       2019. 05 : 새내기 대상 프로그래밍 경진대회 NPC(Newbie Programming Contest) 주관
 
