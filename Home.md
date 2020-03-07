@@ -262,4 +262,8 @@ Can not you solve the problem? Solve it!
 
       2019. 09 : Chung-ang university Programming Contest ( CPC ) 주최
 
+      2019. 11 : ACM-ICPC 본선 대회 진출 ( 81등 : TheOathOfThePeachGarden )
+
       2019. 11 : ChAOS 두 번째 정기 모임 개최 ( 회칙 개정 · 4대 회장 선거 )
+
+      2019. 12 : 4대 정 회장 19 신수현 취임
