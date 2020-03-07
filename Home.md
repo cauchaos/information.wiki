@@ -260,6 +260,8 @@ Can not you solve the problem? Solve it!
 
       2019. 09 : 3대 부 회장 19 신수현 취임
 
+      2019. 09 ~ 12 : 연습형 온라인 프로그래밍 대회 2019 2학기 CSPC 주최
+
       2019. 09 : Chung-ang university Programming Contest ( CPC ) 주최
 
       2019. 11 : ACM-ICPC 본선 대회 진출 ( 81등 : TheOathOfThePeachGarden )
