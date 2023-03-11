@@ -269,3 +269,25 @@ Can not you solve the problem? Solve it!
       2019. 11 : ChAOS 두 번째 정기 모임 개최 ( 회칙 개정 · 4대 회장 선거 )
 
       2019. 12 : 4대 정 회장 19 신수현 취임
+
+- 2022
+
+      2022. 01 : 6대 회장 21 문혜승 취임
+
+      2022. 03 ~ 04 : 2022 ChAOS 클래스 개최
+
+      2022. 09 : 2022 CPC (Chung-ang university Programming Contest) Division 1, 2 주최
+
+      2022. 09 : 부회장 강필중, 김도현, 송하빈, 안재인 취임
+
+      2022. 09 : 2022 통일 공대 동아리 박람회 참여
+
+      2022. 09 : 중앙대학교 SW·AI 전공 코딩경진 대회 수상 ( 최우수상 : 이한길, 문혜승 )
+
+      2022. 10 : ACM-ICPC 대회 참가 ( 64th: 123, 97th : HeukseokZZANG )
+
+      2023. 03 : 2023 CHAC( ChAOS Hello Algorithm 2023 Contest ) 주최
+
+      
+
+
